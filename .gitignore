@@ -15,5 +15,6 @@ test_install/
 residuos/
 
 # Dist setup files (allow the installer)
+dist/*
 !dist/Setup/
 !dist/Setup/*

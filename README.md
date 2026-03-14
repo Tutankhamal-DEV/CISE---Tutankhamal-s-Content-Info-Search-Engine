@@ -33,7 +33,7 @@
   <a href="https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine" target="_blank">
     <img src="https://img.shields.io/badge/REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=FF3333" alt="GitHub" />
   </a>
-  <a href="https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine/releases" target="_blank">
+  <a href="https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine/raw/main/dist/Setup/CISE_Installer_v1.0.0.exe" target="_blank">
     <img src="https://img.shields.io/badge/DOWNLOAD-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjMzMzMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjEgMTV2NGEyIDIgMCAwIDEtMiAyaC0xNGEyIDIgMCAwIDEtMi0ydi00Ii8+PHBhdGggZD0ibTcgMTAgNSA1IDUtNSIvPjxwYXRoIGQ9Ik0xMiAxNVYzIi8+PC9zdmc+" alt="Download" />
   </a>
   
