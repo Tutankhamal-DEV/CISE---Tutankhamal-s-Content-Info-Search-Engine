@@ -140,9 +140,7 @@ TutasScrapperTool_Portable.zip
 test_install/
 residuos/
 
-# Installer folder (keep only the installer in dist/Setup)
+# Installer folder (allow the whole Setup folder)
 dist/*
 !dist/Setup/
-dist/Setup/*
-!dist/Setup/CISE_Installer_v1.0.0.exe
-!dist/Setup/TutankhamalSearchEngine_Installer_v1.0.0.exe
+!dist/Setup/*
