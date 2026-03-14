@@ -52,16 +52,16 @@
 <div align="center">
 
 ### Busca Global
-  Encontre filmes e séries usando títulos originais ou localizados com filtragem inteligente.
+Encontre filmes e séries usando títulos originais ou localizados com filtragem inteligente.
 
-  ### Scraping de Fonte Dupla
-  Integrado com **TMDB API** e **IMDb (Cinemagoer)** para metadados completos.
+### Scraping de Fonte Dupla
+Integrado com **TMDB API** e **IMDb (Cinemagoer)** para metadados completos.
 
-  ### Exportações Isoladas
-  Estrutura automática de pastas: Pôsteres, Backdrops, Elenco e Logos.
+### Exportações Isoladas
+Estrutura automática de pastas: Pôsteres, Backdrops, Elenco e Logos.
 
-  ### Downloads Paralelos
-  Motor multi-threaded para extração de imagens em alta velocidade.
+### Downloads Paralelos
+Motor multi-threaded para extração de imagens em alta velocidade.
 
 </div>
 
@@ -92,102 +92,102 @@
 
 ---
 
-  ## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Fluxo de Trabalho
+## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Fluxo de Trabalho
 
-  <div align="center">
+<div align="center">
 
-  **1. Busca**  
-  Insira um título e ano opcional. O CISE consulta a **API do TMDB** para resultados correspondentes.
+**1. Busca**  
+Insira um título e ano opcional. O CISE consulta a **API do TMDB** para resultados correspondentes.
 
-  **2. Seleção**  
-  Escolha a obra correta na lista de resultados para carregar os detalhes completos.
+**2. Seleção**  
+Escolha a obra correta na lista de resultados para carregar os detalhes completos.
 
-  **3. Enriquecimento**  
-  O CISE conecta-se automaticamente ao **IMDb (via Cinemagoer)** para buscar dados suplementares como Curiosidades, Erros e Dados Técnicos.
+**3. Enriquecimento**  
+O CISE conecta-se automaticamente ao **IMDb (via Cinemagoer)** para buscar dados suplementares como Curiosidades, Erros e Dados Técnicos.
 
-  **4. Customização**  
-  Use o painel de Configurações para definir as chaves de API, limites de download e idioma preferencial.
+**4. Customização**  
+Use o painel de Configurações para definir as chaves de API, limites de download e idioma preferencial.
 
-  **5. Exportação**  
-  Selecione quais arquivos deseja (Info em texto, Posters, Backdrops, Fotos do elenco) e o CISE irá organizá-los em uma pasta dedicada.
+**5. Exportação**  
+Selecione quais arquivos deseja (Info em texto, Posters, Backdrops, Fotos do elenco) e o CISE irá organizá-los em uma pasta dedicada.
 
-  </div>
+</div>
 
-  <br />
+<br />
 
-  ---
+---
 
-  ## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Visão Lógica
+## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Visão Lógica
 
-  A lógica central é construída em torno do `ScraperController`, que gerencia a integração de fonte dupla de alta performance:
+A lógica central é construída em torno do `ScraperController`, que gerencia a integração de fonte dupla de alta performance:
 
-  ```python
-  def enrich_with_imdb(self, work, lang_code="pt-BR"):
-      # 1. Busca dados no IMDb usando o IMDb ID do TMDB
-      # 2. Extrai especificações técnicas (Aspect Ratio, Sound Mix)
-      # 3. Recupera curiosidades e frases marcantes
-      self._imdb.enrich_work(work, lang_code=lang_code)
-  ```
+```python
+def enrich_with_imdb(self, work, lang_code="pt-BR"):
+    # 1. Busca dados no IMDb usando o IMDb ID do TMDB
+    # 2. Extrai especificações técnicas (Aspect Ratio, Sound Mix)
+    # 3. Recupera curiosidades e frases marcantes
+    self._imdb.enrich_work(work, lang_code=lang_code)
+```
 
-  <br />
+<br />
 
-  ---
+---
 
-  ## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Instalação e Build
+## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Instalação e Build
 
-  <div align="center">
+<div align="center">
 
-  ### Requisitos
-  **Python 3.10+**  
-  **Inno Setup 6** (para o instalador)  
-  **PyInstaller** (para o executável)
+### Requisitos
+**Python 3.10+**  
+**Inno Setup 6** (para o instalador)  
+**PyInstaller** (para o executável)
 
-  ### Build a partir do Código Fonte
-  `pip install -r requirements.txt`  
-  `pyinstaller --noconfirm --onefile --windowed --add-data "assets;assets" --icon "assets/icon.ico" --name "TutankhamalSearchEngine" main.py`
+### Build a partir do Código Fonte
+`pip install -r requirements.txt`  
+`pyinstaller --noconfirm --onefile --windowed --add-data "assets;assets" --icon "assets/icon.ico" --name "TutankhamalSearchEngine" main.py`
 
-  </div>
+</div>
 
-  <br />
+<br />
 
-  ---
+---
 
-  ## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Dependências e Licenças
+## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Dependências e Licenças
 
-  <div align="center">
+<div align="center">
 
-  **TMDB API**  
-  Requer atribuição conforme os [Termos de Uso do TMDB](https://www.themoviedb.org/documentation/api/terms-of-use).
+**TMDB API**  
+Requer atribuição conforme os [Termos de Uso do TMDB](https://www.themoviedb.org/documentation/api/terms-of-use).
 
-  **Cinemagoer**  
-  Licenciado sob [GPL v2+](https://github.com/cinemagoer/cinemagoer/blob/master/LICENSE.txt).
+**Cinemagoer**  
+Licenciado sob [GPL v2+](https://github.com/cinemagoer/cinemagoer/blob/master/LICENSE.txt).
 
-  **CustomTkinter**  
-  Licenciado sob [Licença MIT](https://github.com/TomSchimansky/CustomTkinter/blob/master/LICENSE).
+**CustomTkinter**  
+Licenciado sob [Licença MIT](https://github.com/TomSchimansky/CustomTkinter/blob/master/LICENSE).
 
-  **Pillow**  
-  Licenciado sob [Licença HPND](https://github.com/python-pillow/Pillow/blob/main/LICENSE).
+**Pillow**  
+Licenciado sob [Licença HPND](https://github.com/python-pillow/Pillow/blob/main/LICENSE).
 
-  **Requests**  
-  Licenciado sob [Licença Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE).
+**Requests**  
+Licenciado sob [Licença Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE).
 
-  </div>
+</div>
 
-  <br />
+<br />
 
-  ---
+---
 
-  ## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Licença e Atribuição
+## <img src="https://img.shields.io/badge/_-000000?style=flat&logo=amp&logoColor=FF3333" height="20"> Licença e Atribuição
 
-  Este projeto está licenciado sob uma **Licença MIT Modificada**.
+Este projeto está licenciado sob uma **Licença MIT Modificada**.
 
-  **OBRIGATÓRIO:** Qualquer uso, fork ou distribuição deve incluir uma referência visível e hyperlink para o [Repositório Oficial](https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine).
+**OBRIGATÓRIO:** Qualquer uso, fork ou distribuição deve incluir uma referência visível e hyperlink para o [Repositório Oficial](https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine).
 
-  Leia a [LICENÇA](LICENSE.pt-BR) completa para mais detalhes.
+Leia a [LICENÇA](LICENSE.pt-BR) completa para mais detalhes.
 
-  ---
+---
 
-  <div align="center">
-    <p>Disponível em: <a href="README.md">English</a></p>
-    <p>Desenvolvido por <b>Tutankhamal DEV</b></p>
-  </div>
+<div align="center">
+  <p>Disponível em: <a href="README.md">English</a></p>
+  <p>Desenvolvido por <b>Tutankhamal DEV</b></p>
+</div>
