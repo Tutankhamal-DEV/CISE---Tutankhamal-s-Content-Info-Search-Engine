@@ -1,4 +1,8 @@
 <div align="center">
+  <p>
+    <a href="README.md">English</a> • 
+    <a href="README.pt-BR.md"><b>Português (Brasil)</b></a>
+  </p>
   <img src="assets/tutankhamal_logo.svg" alt="CISE Banner" width="200" style="border-radius: 8px;">
   
   <br />
@@ -133,13 +137,10 @@ Este projeto está licenciado sob uma **Licença MIT Modificada**.
 
 - **OBRIGATÓRIO:** Qualquer uso, fork ou distribuição deve incluir uma referência visível e hyperlink para o [Repositório Oficial](https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine).
 
-Leia a [LICENÇA](LICENSE) completa para mais detalhes.
+Leia a [LICENÇA](LICENSE.pt-BR) completa para mais detalhes.
 
-<br />
+---
 
 <div align="center">
-  <br />
-  <p style="font-family: monospace; color: #666666;">
-    © 2026 André Borba "Tutankhamal" · <a href="https://tutankhamal.com" style="color: #FF3333; text-decoration: none;">tutankhamal.com</a>
-  </p>
-</div>
+  <p>Disponível em: <a href="README.md">English</a></p>
+  <p>Feito com ❤️ por <b>Tutankhamal DEV</b></p>

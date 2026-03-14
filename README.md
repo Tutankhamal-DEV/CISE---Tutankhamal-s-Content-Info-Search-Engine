@@ -1,4 +1,8 @@
 <div align="center">
+  <p>
+    <a href="README.md"><b>English</b></a> • 
+    <a href="README.pt-BR.md">Português (Brasil)</a>
+  </p>
   <img src="assets/tutankhamal_logo.svg" alt="CISE Banner" width="200" style="border-radius: 8px;">
   
   <br />
@@ -135,11 +139,9 @@ This project is licensed under a **Modified MIT License**.
 
 Read the full [LICENSE](LICENSE) for more details.
 
-<br />
+---
 
 <div align="center">
-  <br />
-  <p style="font-family: monospace; color: #666666;">
-    © 2026 André Borba "Tutankhamal" · <a href="https://tutankhamal.com" style="color: #FF3333; text-decoration: none;">tutankhamal.com</a>
-  </p>
+  <p>Available in: <a href="README.pt-BR.md">Português (Brasil)</a></p>
+  <p>Made with ❤️ by <b>Tutankhamal DEV</b></p>
 </div>
