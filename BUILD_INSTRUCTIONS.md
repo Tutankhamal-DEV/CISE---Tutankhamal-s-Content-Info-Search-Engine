@@ -6,7 +6,7 @@ Este guia explica como gerar o instalador standalone final para o **CISE (Conten
 
 ---
 
-## 🇺🇸 English Version
+## English Version
 
 ### Prerequisites (For Developers)
 To compile the project, you must have:
@@ -28,11 +28,11 @@ We provide a script to automate the entire process:
 
 ### Final Output
 After successful execution, the distribution file will be located at:
-📂 **`dist\Setup\CISE_Installer_v1.0.0.exe`**
+`dist\Setup\CISE_Installer_v1.0.0.exe`
 
 ---
 
-## 🇧🇷 Versão em Português
+## Versão em Português
 
 ### Pré-requisitos (Para Desenvolvedores)
 Para compilar o projeto, você deve ter:
@@ -54,11 +54,13 @@ Fornecemos um script para automatizar todo o processo:
 
 ### Arquivo Final
 Após a execução bem-sucedida, o arquivo de distribuição estará localizado em:
-📂 **`dist\Setup\CISE_Installer_v1.0.0.exe`**
+`dist\Setup\CISE_Installer_v1.0.0.exe`
 
 ---
 
-## ⚖️ License & Attribution / Licença e Atribuição
+## Legal & Attribution / Licença e Atribuição
 Remember that this software is licensed under a **Modified MIT License**. Any distribution must include a link to the original repository.
 
 Lembre-se que este software está licenciado sob uma **Licença MIT Modificada**. Qualquer distribuição deve incluir um link para o repositório original.
+
+Developed by **Tutankhamal DEV**
