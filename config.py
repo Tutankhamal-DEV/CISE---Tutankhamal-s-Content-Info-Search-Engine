@@ -64,7 +64,7 @@ else:
 CONFIG_FILE = os.path.join(DATA_DIR, "settings.json")
 DEFAULT_OUTPUT_DIR = os.path.join(DATA_DIR, "output")
 
-PROJECT_NAME = "CISE — Content Info Search Engine"
+PROJECT_NAME = "CISE - Content Info Search Engine"
 PROJECT_URL = "https://tutankhamal.com"
 PROJECT_REPO = "https://github.com/Tutankhamal-DEV/CISE---Tutankhamal-s-Content-Info-Search-Engine"
 PROJECT_AUTHOR = "Tutankhamal DEV"

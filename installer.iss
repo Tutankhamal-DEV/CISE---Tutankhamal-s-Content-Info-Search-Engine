@@ -10,7 +10,7 @@ AppUpdatesURL=https://tutankhamal.com
 ; Set the default installation folder to LocalAppData so the app can freely write to /output 
 ; without triggering Windows UAC Permission Denied errors.
 DefaultDirName={localappdata}\Tutankhamal DEV\Content Info Search Engine
-DefaultGroupName=CISE — Content Info Search Engine
+DefaultGroupName=CISE - Content Info Search Engine
 DisableProgramGroupPage=yes
 ; Make the installer run as current user (no admin rights needed for LocalAppData)
 PrivilegesRequired=lowest
@@ -36,9 +36,9 @@ Source: "assets\*"; DestDir: "{app}\assets"; Flags: ignoreversion recursesubdirs
 Source: "output\*"; DestDir: "{app}\output"; Flags: ignoreversion recursesubdirs createallsubdirs skipifsourcedoesntexist
 
 [Icons]
-Name: "{group}\CISE — Content Info Search Engine"; Filename: "{app}\TutankhamalSearchEngine.exe"; WorkingDir: "{app}"
-Name: "{group}\{cm:UninstallProgram,CISE — Content Info Search Engine}"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\CISE — Content Info Search Engine"; Filename: "{app}\TutankhamalSearchEngine.exe"; Tasks: desktopicon; WorkingDir: "{app}"
+Name: "{group}\CISE - Content Info Search Engine"; Filename: "{app}\TutankhamalSearchEngine.exe"; WorkingDir: "{app}"
+Name: "{group}\{cm:UninstallProgram,CISE - Content Info Search Engine}"; Filename: "{uninstallexe}"
+Name: "{autodesktop}\CISE - Content Info Search Engine"; Filename: "{app}\TutankhamalSearchEngine.exe"; Tasks: desktopicon; WorkingDir: "{app}"
 
 [Run]
-Filename: "{app}\TutankhamalSearchEngine.exe"; Description: "{cm:LaunchProgram,CISE — Content Info Search Engine}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\TutankhamalSearchEngine.exe"; Description: "{cm:LaunchProgram,CISE - Content Info Search Engine}"; Flags: nowait postinstall skipifsilent

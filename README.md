@@ -17,6 +17,8 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/VERSION-1.0.0-000000?style=flat&color=000000&labelColor=000000&logoColor=FF3333&logo=google-cloud" />
+  <img src="https://img.shields.io/badge/COMPATIBILITY-WINDOWS_10_%7C_11-000000?style=flat&color=000000&labelColor=000000&logoColor=FF3333&logo=windows" />
+  <img src="https://img.shields.io/badge/SOURCE-CROSS--PLATFORM-000000?style=flat&color=000000&labelColor=000000&logoColor=FF3333&logo=python" />
   
   <p style="color: #cccccc; font-size: 16px; max-width: 700px; line-height: 1.6;">
     <b>CISE (Content Info Search Engine)</b> is a fast, minimalist, and open-source desktop application designed for high-performance scraping and organization of audiovisual metadata.

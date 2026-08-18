@@ -1,4 +1,4 @@
-# CISE — Build & Distribution Instructions / Instruções de Build e Distribuição
+# CISE - Build & Distribution Instructions / Instruções de Build e Distribuição
 
 This guide explains how to generate the final standalone installer for **CISE (Content Info Search Engine)**, ready to be distributed to end-users on Windows.
 
@@ -6,12 +6,18 @@ Este guia explica como gerar o instalador standalone final para o **CISE (Conten
 
 ---
 
+## 💻 OS Compatibility
+- **Windows (.exe)**: Fully compatible with Windows 10 and 11.
+- **Source Code**: Cross-platform compatibility (Windows, macOS, Linux) when running via Python.
+
+---
+
 ## English Version
 
 ### Prerequisites (For Developers)
 To compile the project, you must have:
-1.  **Python 3.10+** (with "Add Python to PATH" enabled).
-2.  **Inno Setup 6+** (Free tool to create Windows installers).
+1.  **Python 3.10+** (Windows, macOS, or Linux).
+2.  **Inno Setup 6+** (Only for creating the Windows installer).
     *   Download: [https://jrsoftware.org/isdl.php](https://jrsoftware.org/isdl.php)
 
 ### Build Process (Automatic)
@@ -32,12 +38,18 @@ After successful execution, the distribution file will be located at:
 
 ---
 
-## Versão em Português
+## 💻 Compatibilidade
+- **Windows (.exe)**: Totalmente compatível com Windows 10 e 11.
+- **Código Fonte**: Compatibilidade multiplataforma (Windows, macOS, Linux) ao executar via Python.
+
+---
+
+## 🇧🇷 Versão em Português
 
 ### Pré-requisitos (Para Desenvolvedores)
 Para compilar o projeto, você deve ter:
-1.  **Python 3.10+** (com a opção "Add Python to PATH" marcada).
-2.  **Inno Setup 6+** (Ferramenta gratuita para criar instaladores Windows).
+1.  **Python 3.10+** (Windows, macOS ou Linux).
+2.  **Inno Setup 6+** (Somente para criar o instalador Windows).
     *   Download: [https://jrsoftware.org/isdl.php](https://jrsoftware.org/isdl.php)
 
 ### Processo de Build (Automático)

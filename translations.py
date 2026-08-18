@@ -1,6 +1,6 @@
 TRANSLATIONS = {
     "pt-BR": {
-        "app_title": "CISE — Content Info Search Engine",
+        "app_title": "CISE - Content Info Search Engine",
         "search": "BUSCAR OBRA",
         "title_label": "Título",
         "year_label": "Ano de Lançamento",
@@ -90,7 +90,7 @@ TRANSLATIONS = {
         "fetching_tech": "Buscando dados técnicos...",
     },
     "en-US": {
-        "app_title": "CISE — Content Info Search Engine",
+        "app_title": "CISE - Content Info Search Engine",
         "search": "SEARCH MEDIA",
         "title_label": "Title",
         "year_label": "Release Year",

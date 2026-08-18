@@ -180,7 +180,7 @@ class TextExporter:
     def _write_json(self, work: Work, filepath: str):
         data = work.to_dict()
         data["_meta"] = {
-            "generator": "CISE — Content Info Search Engine",
+            "generator": "CISE - Content Info Search Engine",
             "author": "Tutankhamal DEV",
             "generated_at": datetime.now().isoformat(),
             "version": "1.0",

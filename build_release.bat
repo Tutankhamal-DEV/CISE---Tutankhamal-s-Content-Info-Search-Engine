@@ -45,13 +45,13 @@ echo [4/4] Compiling Installer with Inno Setup...
 :: Attempt to find ISCC (Inno Setup Compiler) in common locations
 set "ISCC_PATH="
 
-if exist "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" (
-    set "ISCC_PATH=C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+if exist "D:\Program Files (x86)\Inno Setup 6\ISCC.exe" (
+    set "ISCC_PATH=D:\Program Files (x86)\Inno Setup 6\ISCC.exe"
     goto :FOUND_INNO
 )
 
-if exist "C:\Program Files\Inno Setup 6\ISCC.exe" (
-    set "ISCC_PATH=C:\Program Files\Inno Setup 6\ISCC.exe"
+if exist "D:\Program Files\Inno Setup 6\ISCC.exe" (
+    set "ISCC_PATH=D:\Program Files\Inno Setup 6\ISCC.exe"
     goto :FOUND_INNO
 )
 
